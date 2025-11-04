@@ -1,5 +1,5 @@
 # app.py — SEO Writer GUI v2.3 (WhomeAI images + Categories + No-H1 + FAQ)
-import os, io, json, uuid, pytz, logging
+import os, io, json, uuid, pytz, logging, streamlit as st
 import datetime as dt
 import streamlit as st
 import pandas as pd
@@ -23,6 +23,26 @@ from core.wp import (
     wp_upload_media_from_bytes, wp_post, wp_list_categories,
     wp_ensure_categories, wp_check_connection
 )
+
+def _load_secrets_into_env():
+    # WP
+    if "wp" in st.secrets:
+        os.environ["WP_SITE"] = st.secrets["wp"].get("site", os.getenv("WP_SITE",""))
+        os.environ["WP_USER"] = st.secrets["wp"].get("user", os.getenv("WP_USER",""))
+        os.environ["WP_APP_PASSWORD"] = st.secrets["wp"].get("app_password", os.getenv("WP_APP_PASSWORD",""))
+    # Google
+    if "google" in st.secrets:
+        os.environ["GOOGLE_API_KEY"] = st.secrets["google"].get("api_key", os.getenv("GOOGLE_API_KEY",""))
+    # WhomeAI (nếu bạn dùng)
+    if "whomeai" in st.secrets:
+        os.environ["WHOMEAI_API_KEY"] = st.secrets["whomeai"].get("api_key", os.getenv("WHOMEAI_API_KEY",""))
+    # App
+    if "app" in st.secrets:
+        os.environ["APP_TIMEZONE"] = st.secrets["app"].get("timezone", os.getenv("APP_TIMEZONE","Asia/Ho_Chi_Minh"))
+        os.environ["DATA_DIR"] = st.secrets["app"].get("data_dir", os.getenv("DATA_DIR","data"))
+
+# GỌI NGAY TRƯỚC KHI load_dotenv() VÀ os.getenv(...)
+_load_secrets_into_env()
 
 # ====== Load env & Globals ======
 load_dotenv()
