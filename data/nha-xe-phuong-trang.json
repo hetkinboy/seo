@@ -1,0 +1,289 @@
+{
+  "ts": "2025-11-04T17:08:51.378459+07:00",
+  "mode": "tab1",
+  "meta": {
+    "title": "Nhà Xe Phương Trang: Tổng Đài, Đặt Vé Online, Lịch Trình Mới Nhất",
+    "description": "Cập nhật thông tin đầy đủ về nhà xe Phương Trang (FUTA Bus Lines): tổng đài 1900 6067, cách đặt vé online, lịch trình các tuyến, gửi hàng và đánh giá chi tiết.",
+    "slug": "nha-xe-phuong-trang"
+  },
+  "primary_keyword": "nhà xe phương trang",
+  "secondary_keywords": [
+    "xe phương trang",
+    "tổng đài phương trang",
+    "đặt vé xe phương trang",
+    "lịch trình xe phương trang",
+    "FUTA Bus Lines",
+    "gửi hàng phương trang",
+    "xe khách phương trang",
+    "vé xe phương trang",
+    "bến xe phương trang",
+    "FUTA Express"
+  ],
+  "faq": [
+    {
+      "q": "Làm sao để liên hệ tổng đài nhà xe Phương Trang?",
+      "a": "Bạn có thể liên hệ tổng đài Phương Trang qua số điện thoại duy nhất trên toàn quốc là 1900 6067. Sau khi kết nối, bạn có thể chọn các phím nhánh để được hỗ trợ về đặt vé, gửi hàng hoặc các vấn đề khác."
+    },
+    {
+      "q": "Tôi có thể hủy hoặc đổi vé xe Phương Trang đã đặt không?",
+      "a": "Có. Theo chính sách của Phương Trang, bạn có thể đổi hoặc hủy vé. Tuy nhiên, bạn cần thực hiện việc này trước giờ xe khởi hành một khoảng thời gian nhất định (thường là vài giờ) và có thể phải chịu một khoản phí nhỏ. Tốt nhất là bạn nên liên hệ trực tiếp với tổng đài hoặc đến văn phòng gần nhất để được hỗ trợ chi tiết."
+    },
+    {
+      "q": "Xe Phương Trang có dịch vụ trung chuyển tận nơi không?",
+      "a": "Có. Tại các thành phố lớn như TP.HCM, Đà Lạt, Cần Thơ, Nha Trang, Đà Nẵng..., nhà xe Phương Trang có cung cấp dịch vụ xe trung chuyển miễn phí để đưa đón hành khách trong phạm vi bán kính quy định (thường là 10km) từ các bến xe hoặc văn phòng chính. Khi đặt vé, bạn nên hỏi rõ nhân viên về điểm đón/trả của xe trung chuyển."
+    },
+    {
+      "q": "Tôi có thể mang thú cưng lên xe Phương Trang không?",
+      "a": "Theo quy định hiện tại, nhà xe Phương Trang không chấp nhận vận chuyển thú cưng trên khoang hành khách. Tuy nhiên, bạn có thể gửi thú cưng theo dạng hàng hóa ký gửi qua dịch vụ FUTA Express, với điều kiện thú cưng phải được đặt trong lồng chuyên dụng và để dưới hầm xe."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Nhà Xe Phương Trang: Tổng Đài, Đặt Vé Online, Lịch Trình Mới Nhất",
+        "description": "Cập nhật thông tin đầy đủ về nhà xe Phương Trang (FUTA Bus Lines): tổng đài 1900 6067, cách đặt vé online, lịch trình các tuyến, gửi hàng và đánh giá chi tiết.",
+        "author": {
+          "@type": "Organization",
+          "name": "SEO Expert"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "SEO Expert",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://example.com/logo.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://example.com/nha-xe-phuong-trang"
+        },
+        "articleBody": "Khi nhắc đến những chuyến đi đường dài tại Việt Nam, cái tên nhà xe Phương Trang (hay FUTA Bus Lines) gần như là lựa chọn hàng đầu của rất nhiều hành khách. Bài viết này sẽ là cẩm nang toàn tập, cung cấp cho bạn mọi thông tin cần thiết về nhà xe Phương Trang, từ cách liên hệ tổng đài, đặt vé nhanh chóng, tra cứu lịch trình cho đến các dịch vụ tiện ích khác."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Làm sao để liên hệ tổng đài nhà xe Phương Trang?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bạn có thể liên hệ tổng đài Phương Trang qua số điện thoại duy nhất trên toàn quốc là 1900 6067. Sau khi kết nối, bạn có thể chọn các phím nhánh để được hỗ trợ về đặt vé, gửi hàng hoặc các vấn đề khác."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Tôi có thể hủy hoặc đổi vé xe Phương Trang đã đặt không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Có. Theo chính sách của Phương Trang, bạn có thể đổi hoặc hủy vé. Tuy nhiên, bạn cần thực hiện việc này trước giờ xe khởi hành một khoảng thời gian nhất định (thường là vài giờ) và có thể phải chịu một khoản phí nhỏ. Tốt nhất là bạn nên liên hệ trực tiếp với tổng đài hoặc đến văn phòng gần nhất để được hỗ trợ chi tiết."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Xe Phương Trang có dịch vụ trung chuyển tận nơi không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Có. Tại các thành phố lớn như TP.HCM, Đà Lạt, Cần Thơ, Nha Trang, Đà Nẵng..., nhà xe Phương Trang có cung cấp dịch vụ xe trung chuyển miễn phí để đưa đón hành khách trong phạm vi bán kính quy định (thường là 10km) từ các bến xe hoặc văn phòng chính. Khi đặt vé, bạn nên hỏi rõ nhân viên về điểm đón/trả của xe trung chuyển."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Tôi có thể mang thú cưng lên xe Phương Trang không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Theo quy định hiện tại, nhà xe Phương Trang không chấp nhận vận chuyển thú cưng trên khoang hành khách. Tuy nhiên, bạn có thể gửi thú cưng theo dạng hàng hóa ký gửi qua dịch vụ FUTA Express, với điều kiện thú cưng phải được đặt trong lồng chuyên dụng và để dưới hầm xe."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "content_markdown": "<h2 id=\"nha-xe-phuong-trang-tong-ai-at-ve-online-lich-trinh-anh-gia-chi-tiet\">Nhà Xe Phương Trang: Tổng Đài, Đặt Vé Online, Lịch Trình &amp; Đánh Giá Chi Tiết</h2>\n<p>Khi nhắc đến những chuyến đi đường dài tại Việt Nam, cái tên <strong>nhà xe Phương Trang</strong> (hay FUTA Bus Lines) gần như là lựa chọn hàng đầu của rất nhiều hành khách. Với màu cam đặc trưng, mạng lưới tuyến đường rộng khắp và chất lượng dịch vụ không ngừng được cải thiện, Phương Trang đã khẳng định vị thế vững chắc trong ngành vận tải hành khách. </p>\n<p>Bài viết này sẽ là cẩm nang toàn tập, cung cấp cho bạn mọi thông tin cần thiết về nhà xe Phương Trang, từ cách liên hệ tổng đài, đặt vé nhanh chóng, tra cứu lịch trình cho đến các dịch vụ tiện ích khác. Cùng khám phá ngay nhé!</p>\n<h2 id=\"gioi-thieu-tong-quan-ve-nha-xe-phuong-trang-futa-bus-lines\">Giới thiệu tổng quan về nhà xe Phương Trang - FUTA Bus Lines</h2>\n<p>LimousineVN Cổ phần Xe khách Phương Trang - FUTA Bus Lines được thành lập từ năm 2001. Trải qua hơn hai thập kỷ hình thành và phát triển, Phương Trang đã vươn lên trở thành một trong những doanh nghiệp vận tải lớn và uy tín nhất Việt Nam. </p>\n<p>Với phương châm &ldquo;Chất lượng là danh dự&rdquo;, hãng xe không ngừng đầu tư vào dàn xe đời mới, chủ yếu là các dòng xe giường nằm cao cấp, xe limousine sang trọng, đảm bảo mang đến cho hành khách trải nghiệm êm ái, an toàn và tiện nghi trên mỗi hành trình. Mạng lưới của Phương Trang phủ sóng khắp các tỉnh thành từ Nam ra Bắc, đặc biệt mạnh ở khu vực miền Nam và miền Trung, đáp ứng nhu cầu di chuyển đa dạng của người dân.</p>\n<p>Không chỉ dừng lại ở vận tải hành khách, FUTA Bus Lines còn mở rộng sang các lĩnh vực khác như chuyển phát nhanh hàng hóa (FUTA Express), taxi (FUTA Taxi), mang đến một hệ sinh thái dịch vụ toàn diện.</p>\n<h2 id=\"huong-dan-chi-tiet-4-cach-at-ve-xe-phuong-trang-nhanh-va-tien-loi\">Hướng dẫn chi tiết 4 cách đặt vé xe Phương Trang nhanh và tiện lợi</h2>\n<p>Bạn đang băn khoăn không biết làm thế nào để đặt vé xe khách Phương Trang? Rất đơn giản! Hãng xe cung cấp nhiều phương thức đặt vé linh hoạt để bạn dễ dàng lựa chọn.</p>\n<h3 id=\"1-at-ve-qua-tong-ai-phuong-trang\">1. Đặt vé qua tổng đài Phương Trang</h3>\n<p>Đây là cách truyền thống và được nhiều người lựa chọn, đặc biệt là những hành khách lớn tuổi hoặc không rành công nghệ. Bạn chỉ cần gọi điện thoại đến tổng đài đặt vé toàn quốc.</p>\n<ul>\n<li><strong>Số tổng đài:</strong> <strong>1900 6067</strong></li>\n<li><strong>Ưu điểm:</strong> Nhanh chóng. được nhân viên tư vấn trực tiếp về lịch trình. giá vé. loại xe và các chương trình khuyến mãi.</li>\n<li><strong>Lưu ý:</strong> Tổng đài có thể bị quá tải vào các dịp lễ. Tết hoặc giờ cao điểm. Bạn nên chuẩn bị sẵn thông tin về chuyến đi (điểm đi. điểm đến. ngày giờ) để quá trình đặt vé diễn ra thuận lợi.</li>\n</ul>\n<h3 id=\"2-at-ve-online-qua-website-futa-bus-lines\">2. Đặt vé online qua website FUTA Bus Lines</h3>\n<p>Với sự phát triển của công nghệ. đặt vé trực tuyến đang trở thành xu hướng. Website của Phương Trang có giao diện thân thiện, dễ sử dụng.</p>\n<ul>\n<li><strong>Bước 1:</strong> Truy cập website chính thức: <code>futabus.vn</code></li>\n<li><strong>Bước 2:</strong> Tại trang chủ, chọn điểm đi, điểm đến, ngày đi và nhấn &ldquo;Tìm chuyến&rdquo;.</li>\n<li><strong>Bước 3:</strong> Hệ thống sẽ hiển thị danh sách các chuyến xe có trong ngày. Bạn chọn giờ khởi hành và vị trí giường/ghế mong muốn.</li>\n<li><strong>Bước 4:</strong> Điền đầy đủ thông tin hành khách (họ tên. số điện thoại. email).</li>\n<li><strong>Bước 5:</strong> Chọn phương thức thanh toán (thẻ ATM. thẻ tín dụng. ví điện tử ZaloPay. Momo&hellip;). Sau khi thanh toán thành công. vé điện tử sẽ được gửi về email hoặc số điện thoại của bạn.</li>\n</ul>\n<h3 id=\"3-at-ve-qua-ung-dung-futa\">3. Một kinh nghiệm nhỏ. Đặt vé qua ứng dụng FUTA</h3>\n<p>Ứng dụng FUTA là công cụ đặt vé tiện lợi nhất. cho phép bạn chủ động quản lý chuyến đi ngay trên điện thoại thông minh.</p>\n<ul>\n<li><strong>Bước 1:</strong> Tải ứng dụng &ldquo;FUTA&rdquo; trên App Store (iOS) hoặc Google Play (Android).</li>\n<li><strong>Bước 2:</strong> Đăng ký/đăng nhập tài khoản.</li>\n<li><strong>Bước 3:</strong> Thực hiện các bước tìm chuyến. chọn chỗ và điền thông tin tương tự như trên website.</li>\n<li><strong>Bước 4:</strong> Thanh toán an toàn qua các cổng thanh toán tích hợp.</li>\n<li><strong>Ưu điểm của app:</strong> Thường xuyên có mã giảm giá độc quyền. dễ dàng quản lý vé đã đặt. theo dõi lịch sử chuyến đi và cập nhật thông tin nhanh nhất.</li>\n</ul>\n<h3 id=\"4-mua-ve-truc-tiep-tai-quay-ve-va-ai-ly\">4. Mua vé trực tiếp tại quầy vé và đại lý</h3>\n<p>Nếu bạn ở gần các bến xe hoặc văn phòng của Phương Trang. bạn có thể đến mua vé trực tiếp. </p>\n<ul>\n<li><strong>Cách làm:</strong> Đến quầy vé. cung cấp thông tin chuyến đi cho nhân viên. chọn chỗ. thanh toán và nhận vé giấy.</li>\n<li><strong>Ưu điểm:</strong> Được cầm vé giấy ngay lập tức. phù hợp cho những người không quen thanh toán online.</li>\n<li><strong>Nhược điểm:</strong> Mất thời gian di chuyển. có thể phải xếp hàng chờ đợi. và những vị trí đẹp có thể đã được đặt hết qua kênh online.</li>\n</ul>\n<h2 id=\"cap-nhat-he-thong-tuyen-uong-va-lich-trinh-xe-phuong-trang\">Cập nhật hệ thống tuyến đường và lịch trình xe Phương Trang</h2>\n<p>Nhà xe Phương Trang có mạng lưới tuyến đường rộng lớn. kết nối hàng trăm địa điểm trên cả nước. Dưới đây là một số tuyến đường phổ biến và được nhiều hành khách lựa chọn nhất.</p>\n<h3 id=\"cac-tuyen-uong-trong-iem\">Các tuyến đường trọng điểm</h3>\n<p>Phương Trang khai thác mạnh mẽ các tuyến đường xuất phát từ TP. Hồ Chí Minh đi các tỉnh miền Tây. miền Trung và Tây Nguyên.</p>\n<ul>\n<li><strong>Sài Gòn ⇔ Đà Lạt:</strong> Đây là một trong những tuyến &ldquo;hot&rdquo; nhất. đặc biệt vào cuối tuần và các kỳ nghỉ. Xe giường nằm cao cấp chạy liên tục trong ngày.</li>\n<li><strong>Sài Gòn ⇔ Nha Trang / Mũi Né:</strong> Tuyến đường biển quen thuộc được Phương Trang phục vụ với tần suất dày đặc.</li>\n<li><strong>Sài Gòn ⇔ Cần Thơ:</strong> Tuyến đường huyết mạch kết nối trung tâm kinh tế phía Nam với thủ phủ miền Tây.</li>\n<li><strong>Sài Gòn ⇔ Các tỉnh miền Tây khác:</strong> Rạch Giá, Cà Mau, Châu Đốc, Sóc Trăng&hellip;</li>\n<li><strong>Đà Nẵng ⇔ Sài Gòn / Đà Lạt:</strong> Kết nối các trung tâm du lịch lớn của cả nước.</li>\n</ul>\n<h3 id=\"bang-gia-ve-va-thoi-gian-di-chuyen-mot-so-tuyen-pho-bien\">Bảng giá vé và thời gian di chuyển một số tuyến phổ biến</h3>\n<p>Lưu ý: Giá vé và thời gian có thể thay đổi tùy thuộc vào loại xe, thời điểm đặt vé (ngày thường, cuối tuần, lễ Tết) và tình hình giao thông.</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">Tuyến đường</th>\n<th style=\"text-align: left;\">Giá vé tham khảo (VNĐ)</th>\n<th style=\"text-align: left;\">Thời gian di chuyển (ước tính)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">Sài Gòn ⇔ Đà Lạt</td>\n<td style=\"text-align: left;\">300.000 - 400.000</td>\n<td style=\"text-align: left;\">~ 6 - 8 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Sài Gòn ⇔ Nha Trang</td>\n<td style=\"text-align: left;\">250.000 - 350.000</td>\n<td style=\"text-align: left;\">~ 8 - 9 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Sài Gòn ⇔ Cần Thơ</td>\n<td style=\"text-align: left;\">150.000 - 200.000</td>\n<td style=\"text-align: left;\">~ 3 - 4 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Sài Gòn ⇔ Rạch Giá</td>\n<td style=\"text-align: left;\">170.000 - 220.000</td>\n<td style=\"text-align: left;\">~ 5 - 6 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Sài Gòn ⇔ Đà Nẵng</td>\n<td style=\"text-align: left;\">400.000 - 550.000</td>\n<td style=\"text-align: left;\">~ 18 - 20 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Cần Thơ ⇔ Cà Mau</td>\n<td style=\"text-align: left;\">130.000 - 180.000</td>\n<td style=\"text-align: left;\">~ 3 - 4 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Đà Lạt ⇔ Nha Trang</td>\n<td style=\"text-align: left;\">160.000 - 200.000</td>\n<td style=\"text-align: left;\">~ 3.5 - 4 tiếng</td>\n</tr>\n</tbody>\n</table>\n<p>Để biết thông tin chính xác nhất về lịch trình và giá vé tại thời điểm bạn đi, hãy truy cập website hoặc ứng dụng FUTA.</p>\n<h2 id=\"dich-vu-gui-hang-hoa-phuong-trang-futa-express\">Dịch vụ gửi hàng hóa Phương Trang (FUTA Express)</h2>\n<p>Bên cạnh vận chuyển hành khách, FUTA Express là dịch vụ chuyển phát nhanh hàng hóa uy tín của Phương Trang. Dịch vụ này được nhiều cá nhân và chủ shop online tin dùng nhờ những ưu điểm vượt trội:</p>\n<ul>\n<li><strong>Mạng lưới rộng khắp:</strong> Hàng hóa có thể được gửi đến hầu hết các tỉnh thành có văn phòng Phương Trang hoạt động.</li>\n<li><strong>Thời gian nhanh chóng:</strong> Hàng hóa được vận chuyển theo các chuyến xe khách nên thời gian giao nhận rất nhanh. thường chỉ trong ngày đối với các tuyến gần.</li>\n<li><strong>Giá cước hợp lý:</strong> Chi phí cạnh tranh so với các dịch vụ chuyển phát khác trên thị trường.</li>\n<li><strong>An toàn. đảm bảo:</strong> Hàng hóa được đóng gói cẩn thận và quy trình giao nhận rõ ràng.</li>\n</ul>\n<p>Để gửi hàng. bạn chỉ cần mang hàng hóa đến các trạm hoặc văn phòng của FUTA Express. điền thông tin người gửi. người nhận và thanh toán cước phí.</p>\n<ul>\n<li><strong>Tổng đài gửi hàng FUTA Express:</strong> <strong>1900 6067</strong> (nhấn phím 2)</li>\n</ul>\n<h2 id=\"anh-gia-chat-luong-dich-vu-cua-nha-xe-phuong-trang\">Đánh giá chất lượng dịch vụ của nhà xe Phương Trang</h2>\n<p>Để có cái nhìn khách quan. hãy cùng điểm qua những ưu và nhược điểm của nhà xe Phương Trang dựa trên trải nghiệm của nhiều hành khách.</p>\n<h3 id=\"uu-iem\">Ưu điểm</h3>\n<ul>\n<li><strong>Hệ thống xe hiện đại:</strong> Dàn xe giường nằm. limousine được đầu tư mới. trang bị đầy đủ tiện nghi như wifi. cổng sạc USB. máy lạnh. chăn. nước uống miễn phí.</li>\n<li><strong>Độ phủ sóng rộng:</strong> Có mặt ở hầu hết các tỉnh thành. dễ dàng di chuyển đến nhiều địa điểm.</li>\n<li><strong>Tần suất chuyến lớn:</strong> Các tuyến đường chính có xe chạy liên tục. giúp hành khách linh hoạt lựa chọn giờ khởi hành.</li>\n<li><strong>Hệ thống đặt vé đa dạng:</strong> Cung cấp nhiều kênh đặt vé từ online đến offline. rất tiện lợi.</li>\n<li><strong>Có xe trung chuyển:</strong> Tại nhiều thành phố lớn. Phương Trang có dịch vụ xe trung chuyển miễn phí đưa đón hành khách trong khu vực nội thành. đây là một điểm cộng rất lớn.</li>\n<li><strong>Nhân viên chuyên nghiệp:</strong> Đội ngũ tài xế và nhân viên phục vụ được đào tạo bài bản. thái độ thân thiện.</li>\n</ul>\n<h3 id=\"nhuoc-iem\">Nhược điểm</h3>\n<ul>\n<li><strong>Thường xuyên đông khách:</strong> Do là hãng xe lớn và uy tín. xe Phương Trang thường rất đông. đặc biệt vào dịp lễ Tết. việc mua vé có thể khó khăn và trải nghiệm trên xe đôi khi hơi ồn ào.</li>\n<li><strong>Tình trạng trễ giờ:</strong> Mặc dù hiếm khi xảy ra. nhưng vào những ngày cao điểm hoặc do điều kiện giao thông. xe có thể khởi hành hoặc đến nơi trễ hơn so với dự kiến.</li>\n<li><strong>Chất lượng không đồng đều:</strong> Tại một số tuyến đường ít phổ biến hơn. chất lượng xe hoặc thái độ phục vụ đôi khi không được tốt bằng các tuyến chính.</li>\n</ul>\n<p>Nhìn chung. với những gì đã và đang làm được. nhà xe Phương Trang vẫn là một sự lựa chọn đáng tin cậy cho các hành trình dài của bạn.</p>\n<h2 id=\"cau-hoi-thuong-gap-ve-nha-xe-phuong-trang-faq\">Câu hỏi thường gặp về nhà xe Phương Trang (FAQ)</h2>\n<p>Chúng LimousineVN đã tổng hợp một số câu hỏi mà hành khách thường thắc mắc nhất khi sử dụng dịch vụ của xe khách Phương Trang.</p>\n<p><strong>1. Làm sao để liên hệ tổng đài nhà xe Phương Trang?</strong></p>\n<p>Bạn có thể liên hệ tổng đài Phương Trang qua số điện thoại duy nhất trên toàn quốc là <strong>1900 6067</strong>. Sau khi kết nối. bạn có thể chọn các phím nhánh để được hỗ trợ về đặt vé. gửi hàng hoặc các vấn đề khác.</p>\n<p><strong>2. LimousineVN có thể hủy hoặc đổi vé xe Phương Trang đã đặt không?</strong></p>\n<p>Có. Theo chính sách của Phương Trang, bạn có thể đổi hoặc hủy vé. Tuy nhiên. bạn cần thực hiện việc này trước giờ xe khởi hành một khoảng thời gian nhất định (thường là vài giờ) và có thể phải chịu một khoản phí nhỏ. Tốt nhất là bạn nên liên hệ trực tiếp với tổng đài hoặc đến văn phòng gần nhất để được hỗ trợ chi tiết.</p>\n<p><strong>3. Xe Phương Trang có dịch vụ trung chuyển tận nơi không?</strong></p>\n<p>Có. Tại các thành phố lớn như TP.HCM, Đà Lạt, Cần Thơ, Nha Trang, Đà Nẵng&hellip;, nhà xe Phương Trang có cung cấp dịch vụ xe trung chuyển miễn phí để đưa đón hành khách trong phạm vi bán kính quy định (thường là 10km) từ các bến xe hoặc văn phòng chính. Khi đặt vé. bạn nên hỏi rõ nhân viên về điểm đón/trả của xe trung chuyển để sắp xếp cho thuận tiện.</p>\n<p><strong>4. LimousineVN có thể mang thú cưng lên xe Phương Trang không?</strong></p>\n<p>Theo quy định hiện tại, vì lý do vệ sinh và để tránh ảnh hưởng đến các hành khách khác, nhà xe Phương Trang không chấp nhận vận chuyển thú cưng (chó, mèo&hellip;) trên khoang hành khách. Tuy nhiên. bạn có thể gửi thú cưng theo dạng hàng hóa ký gửi. được đặt trong lồng chuyên dụng và để dưới hầm xe. Hãy liên hệ trước với FUTA Express để biết quy định chi tiết.</p>\n<p>Hy vọng bài viết này đã cung cấp cho bạn những thông tin hữu ích và toàn diện về <strong>nhà xe Phương Trang</strong>. Chúc bạn có những chuyến đi an toàn và thoải mái cùng FUTA Bus Lines!</p>",
+  "slug": "nha-xe-phuong-trang",
+  "wp_response": {
+    "id": 26,
+    "date": "2025-11-04T17:08:50",
+    "date_gmt": "2025-11-04T10:08:50",
+    "guid": {
+      "rendered": "https://limousinevn.vn/nha-xe-phuong-trang-tong-dai-dat-ve-online-lich-trinh-moi-nhat%f0%9f%91%89-ban-co-the-xem-them-tai-limousinevn-de-cap-nhat-chi-tiet-moi-nhat/",
+      "raw": "https://limousinevn.vn/nha-xe-phuong-trang-tong-dai-dat-ve-online-lich-trinh-moi-nhat%f0%9f%91%89-ban-co-the-xem-them-tai-limousinevn-de-cap-nhat-chi-tiet-moi-nhat/"
+    },
+    "modified": "2025-11-04T17:08:50",
+    "modified_gmt": "2025-11-04T10:08:50",
+    "password": "",
+    "slug": "nha-xe-phuong-trang-tong-dai-dat-ve-online-lich-trinh-moi-nhat%f0%9f%91%89-ban-co-the-xem-them-tai-limousinevn-de-cap-nhat-chi-tiet-moi-nhat",
+    "status": "publish",
+    "type": "post",
+    "link": "https://limousinevn.vn/nha-xe-phuong-trang-tong-dai-dat-ve-online-lich-trinh-moi-nhat%f0%9f%91%89-ban-co-the-xem-them-tai-limousinevn-de-cap-nhat-chi-tiet-moi-nhat/",
+    "title": {
+      "raw": "Nhà Xe Phương Trang: Tổng Đài, Đặt Vé Online, Lịch Trình Mới Nhất\n\n👉 Bạn có thể xem thêm tại LimousineVN để cập nhật chi tiết mới nhất.",
+      "rendered": "Nhà Xe Phương Trang: Tổng Đài, Đặt Vé Online, Lịch Trình Mới Nhất\n\n👉 Bạn có thể xem thêm tại LimousineVN để cập nhật chi tiết mới nhất."
+    },
+    "content": {
+      "raw": "<div class='entry-content'>\n<h2 id=\"nha-xe-phuong-trang-tong-ai-at-ve-online-lich-trinh-anh-gia-chi-tiet\">Nhà Xe Phương Trang: Tổng Đài, Đặt Vé Online, Lịch Trình &amp; Đánh Giá Chi Tiết</h2>\n<p>Khi nhắc đến những chuyến đi đường dài tại Việt Nam, cái tên <strong>nhà xe Phương Trang</strong> (hay FUTA Bus Lines) gần như là lựa chọn hàng đầu của rất nhiều hành khách. Với màu cam đặc trưng, mạng lưới tuyến đường rộng khắp và chất lượng dịch vụ không ngừng được cải thiện, Phương Trang đã khẳng định vị thế vững chắc trong ngành vận tải hành khách. </p>\n<p>Bài viết này sẽ là cẩm nang toàn tập, cung cấp cho bạn mọi thông tin cần thiết về nhà xe Phương Trang, từ cách liên hệ tổng đài, đặt vé nhanh chóng, tra cứu lịch trình cho đến các dịch vụ tiện ích khác. Cùng khám phá ngay nhé!</p>\n<h2 id=\"gioi-thieu-tong-quan-ve-nha-xe-phuong-trang-futa-bus-lines\">Giới thiệu tổng quan về nhà xe Phương Trang - FUTA Bus Lines</h2>\n<p>LimousineVN Cổ phần Xe khách Phương Trang - FUTA Bus Lines được thành lập từ năm 2001. Trải qua hơn hai thập kỷ hình thành và phát triển, Phương Trang đã vươn lên trở thành một trong những doanh nghiệp vận tải lớn và uy tín nhất Việt Nam. </p>\n<p>Với phương châm &ldquo;Chất lượng là danh dự&rdquo;, hãng xe không ngừng đầu tư vào dàn xe đời mới, chủ yếu là các dòng xe giường nằm cao cấp, xe limousine sang trọng, đảm bảo mang đến cho hành khách trải nghiệm êm ái, an toàn và tiện nghi trên mỗi hành trình. Mạng lưới của Phương Trang phủ sóng khắp các tỉnh thành từ Nam ra Bắc, đặc biệt mạnh ở khu vực miền Nam và miền Trung, đáp ứng nhu cầu di chuyển đa dạng của người dân.</p>\n<p>Không chỉ dừng lại ở vận tải hành khách, FUTA Bus Lines còn mở rộng sang các lĩnh vực khác như chuyển phát nhanh hàng hóa (FUTA Express), taxi (FUTA Taxi), mang đến một hệ sinh thái dịch vụ toàn diện.</p>\n<h2 id=\"huong-dan-chi-tiet-4-cach-at-ve-xe-phuong-trang-nhanh-va-tien-loi\">Hướng dẫn chi tiết 4 cách đặt vé xe Phương Trang nhanh và tiện lợi</h2>\n<p>Bạn đang băn khoăn không biết làm thế nào để đặt vé xe khách Phương Trang? Rất đơn giản! Hãng xe cung cấp nhiều phương thức đặt vé linh hoạt để bạn dễ dàng lựa chọn.</p>\n<h3 id=\"1-at-ve-qua-tong-ai-phuong-trang\">1. Đặt vé qua tổng đài Phương Trang</h3>\n<p>Đây là cách truyền thống và được nhiều người lựa chọn, đặc biệt là những hành khách lớn tuổi hoặc không rành công nghệ. Bạn chỉ cần gọi điện thoại đến tổng đài đặt vé toàn quốc.</p>\n<ul>\n<li><strong>Số tổng đài:</strong> <strong>1900 6067</strong></li>\n<li><strong>Ưu điểm:</strong> Nhanh chóng. được nhân viên tư vấn trực tiếp về lịch trình. giá vé. loại xe và các chương trình khuyến mãi.</li>\n<li><strong>Lưu ý:</strong> Tổng đài có thể bị quá tải vào các dịp lễ. Tết hoặc giờ cao điểm. Bạn nên chuẩn bị sẵn thông tin về chuyến đi (điểm đi. điểm đến. ngày giờ) để quá trình đặt vé diễn ra thuận lợi.</li>\n</ul>\n<h3 id=\"2-at-ve-online-qua-website-futa-bus-lines\">2. Đặt vé online qua website FUTA Bus Lines</h3>\n<p>Với sự phát triển của công nghệ. đặt vé trực tuyến đang trở thành xu hướng. Website của Phương Trang có giao diện thân thiện, dễ sử dụng.</p>\n<ul>\n<li><strong>Bước 1:</strong> Truy cập website chính thức: <code>futabus.vn</code></li>\n<li><strong>Bước 2:</strong> Tại trang chủ, chọn điểm đi, điểm đến, ngày đi và nhấn &ldquo;Tìm chuyến&rdquo;.</li>\n<li><strong>Bước 3:</strong> Hệ thống sẽ hiển thị danh sách các chuyến xe có trong ngày. Bạn chọn giờ khởi hành và vị trí giường/ghế mong muốn.</li>\n<li><strong>Bước 4:</strong> Điền đầy đủ thông tin hành khách (họ tên. số điện thoại. email).</li>\n<li><strong>Bước 5:</strong> Chọn phương thức thanh toán (thẻ ATM. thẻ tín dụng. ví điện tử ZaloPay. Momo&hellip;). Sau khi thanh toán thành công. vé điện tử sẽ được gửi về email hoặc số điện thoại của bạn.</li>\n</ul>\n<h3 id=\"3-at-ve-qua-ung-dung-futa\">3. Một kinh nghiệm nhỏ. Đặt vé qua ứng dụng FUTA</h3>\n<p>Ứng dụng FUTA là công cụ đặt vé tiện lợi nhất. cho phép bạn chủ động quản lý chuyến đi ngay trên điện thoại thông minh.</p>\n<ul>\n<li><strong>Bước 1:</strong> Tải ứng dụng &ldquo;FUTA&rdquo; trên App Store (iOS) hoặc Google Play (Android).</li>\n<li><strong>Bước 2:</strong> Đăng ký/đăng nhập tài khoản.</li>\n<li><strong>Bước 3:</strong> Thực hiện các bước tìm chuyến. chọn chỗ và điền thông tin tương tự như trên website.</li>\n<li><strong>Bước 4:</strong> Thanh toán an toàn qua các cổng thanh toán tích hợp.</li>\n<li><strong>Ưu điểm của app:</strong> Thường xuyên có mã giảm giá độc quyền. dễ dàng quản lý vé đã đặt. theo dõi lịch sử chuyến đi và cập nhật thông tin nhanh nhất.</li>\n</ul>\n<h3 id=\"4-mua-ve-truc-tiep-tai-quay-ve-va-ai-ly\">4. Mua vé trực tiếp tại quầy vé và đại lý</h3>\n<p>Nếu bạn ở gần các bến xe hoặc văn phòng của Phương Trang. bạn có thể đến mua vé trực tiếp. </p>\n<ul>\n<li><strong>Cách làm:</strong> Đến quầy vé. cung cấp thông tin chuyến đi cho nhân viên. chọn chỗ. thanh toán và nhận vé giấy.</li>\n<li><strong>Ưu điểm:</strong> Được cầm vé giấy ngay lập tức. phù hợp cho những người không quen thanh toán online.</li>\n<li><strong>Nhược điểm:</strong> Mất thời gian di chuyển. có thể phải xếp hàng chờ đợi. và những vị trí đẹp có thể đã được đặt hết qua kênh online.</li>\n</ul>\n<h2 id=\"cap-nhat-he-thong-tuyen-uong-va-lich-trinh-xe-phuong-trang\">Cập nhật hệ thống tuyến đường và lịch trình xe Phương Trang</h2>\n<p>Nhà xe Phương Trang có mạng lưới tuyến đường rộng lớn. kết nối hàng trăm địa điểm trên cả nước. Dưới đây là một số tuyến đường phổ biến và được nhiều hành khách lựa chọn nhất.</p>\n<h3 id=\"cac-tuyen-uong-trong-iem\">Các tuyến đường trọng điểm</h3>\n<p>Phương Trang khai thác mạnh mẽ các tuyến đường xuất phát từ TP. Hồ Chí Minh đi các tỉnh miền Tây. miền Trung và Tây Nguyên.</p>\n<ul>\n<li><strong>Sài Gòn ⇔ Đà Lạt:</strong> Đây là một trong những tuyến &ldquo;hot&rdquo; nhất. đặc biệt vào cuối tuần và các kỳ nghỉ. Xe giường nằm cao cấp chạy liên tục trong ngày.</li>\n<li><strong>Sài Gòn ⇔ Nha Trang / Mũi Né:</strong> Tuyến đường biển quen thuộc được Phương Trang phục vụ với tần suất dày đặc.</li>\n<li><strong>Sài Gòn ⇔ Cần Thơ:</strong> Tuyến đường huyết mạch kết nối trung tâm kinh tế phía Nam với thủ phủ miền Tây.</li>\n<li><strong>Sài Gòn ⇔ Các tỉnh miền Tây khác:</strong> Rạch Giá, Cà Mau, Châu Đốc, Sóc Trăng&hellip;</li>\n<li><strong>Đà Nẵng ⇔ Sài Gòn / Đà Lạt:</strong> Kết nối các trung tâm du lịch lớn của cả nước.</li>\n</ul>\n<h3 id=\"bang-gia-ve-va-thoi-gian-di-chuyen-mot-so-tuyen-pho-bien\">Bảng giá vé và thời gian di chuyển một số tuyến phổ biến</h3>\n<p>Lưu ý: Giá vé và thời gian có thể thay đổi tùy thuộc vào loại xe, thời điểm đặt vé (ngày thường, cuối tuần, lễ Tết) và tình hình giao thông.</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">Tuyến đường</th>\n<th style=\"text-align: left;\">Giá vé tham khảo (VNĐ)</th>\n<th style=\"text-align: left;\">Thời gian di chuyển (ước tính)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">Sài Gòn ⇔ Đà Lạt</td>\n<td style=\"text-align: left;\">300.000 - 400.000</td>\n<td style=\"text-align: left;\">~ 6 - 8 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Sài Gòn ⇔ Nha Trang</td>\n<td style=\"text-align: left;\">250.000 - 350.000</td>\n<td style=\"text-align: left;\">~ 8 - 9 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Sài Gòn ⇔ Cần Thơ</td>\n<td style=\"text-align: left;\">150.000 - 200.000</td>\n<td style=\"text-align: left;\">~ 3 - 4 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Sài Gòn ⇔ Rạch Giá</td>\n<td style=\"text-align: left;\">170.000 - 220.000</td>\n<td style=\"text-align: left;\">~ 5 - 6 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Sài Gòn ⇔ Đà Nẵng</td>\n<td style=\"text-align: left;\">400.000 - 550.000</td>\n<td style=\"text-align: left;\">~ 18 - 20 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Cần Thơ ⇔ Cà Mau</td>\n<td style=\"text-align: left;\">130.000 - 180.000</td>\n<td style=\"text-align: left;\">~ 3 - 4 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Đà Lạt ⇔ Nha Trang</td>\n<td style=\"text-align: left;\">160.000 - 200.000</td>\n<td style=\"text-align: left;\">~ 3.5 - 4 tiếng</td>\n</tr>\n</tbody>\n</table>\n<p>Để biết thông tin chính xác nhất về lịch trình và giá vé tại thời điểm bạn đi, hãy truy cập website hoặc ứng dụng FUTA.</p>\n<h2 id=\"dich-vu-gui-hang-hoa-phuong-trang-futa-express\">Dịch vụ gửi hàng hóa Phương Trang (FUTA Express)</h2>\n<p>Bên cạnh vận chuyển hành khách, FUTA Express là dịch vụ chuyển phát nhanh hàng hóa uy tín của Phương Trang. Dịch vụ này được nhiều cá nhân và chủ shop online tin dùng nhờ những ưu điểm vượt trội:</p>\n<ul>\n<li><strong>Mạng lưới rộng khắp:</strong> Hàng hóa có thể được gửi đến hầu hết các tỉnh thành có văn phòng Phương Trang hoạt động.</li>\n<li><strong>Thời gian nhanh chóng:</strong> Hàng hóa được vận chuyển theo các chuyến xe khách nên thời gian giao nhận rất nhanh. thường chỉ trong ngày đối với các tuyến gần.</li>\n<li><strong>Giá cước hợp lý:</strong> Chi phí cạnh tranh so với các dịch vụ chuyển phát khác trên thị trường.</li>\n<li><strong>An toàn. đảm bảo:</strong> Hàng hóa được đóng gói cẩn thận và quy trình giao nhận rõ ràng.</li>\n</ul>\n<p>Để gửi hàng. bạn chỉ cần mang hàng hóa đến các trạm hoặc văn phòng của FUTA Express. điền thông tin người gửi. người nhận và thanh toán cước phí.</p>\n<ul>\n<li><strong>Tổng đài gửi hàng FUTA Express:</strong> <strong>1900 6067</strong> (nhấn phím 2)</li>\n</ul>\n<h2 id=\"anh-gia-chat-luong-dich-vu-cua-nha-xe-phuong-trang\">Đánh giá chất lượng dịch vụ của nhà xe Phương Trang</h2>\n<p>Để có cái nhìn khách quan. hãy cùng điểm qua những ưu và nhược điểm của nhà xe Phương Trang dựa trên trải nghiệm của nhiều hành khách.</p>\n<h3 id=\"uu-iem\">Ưu điểm</h3>\n<ul>\n<li><strong>Hệ thống xe hiện đại:</strong> Dàn xe giường nằm. limousine được đầu tư mới. trang bị đầy đủ tiện nghi như wifi. cổng sạc USB. máy lạnh. chăn. nước uống miễn phí.</li>\n<li><strong>Độ phủ sóng rộng:</strong> Có mặt ở hầu hết các tỉnh thành. dễ dàng di chuyển đến nhiều địa điểm.</li>\n<li><strong>Tần suất chuyến lớn:</strong> Các tuyến đường chính có xe chạy liên tục. giúp hành khách linh hoạt lựa chọn giờ khởi hành.</li>\n<li><strong>Hệ thống đặt vé đa dạng:</strong> Cung cấp nhiều kênh đặt vé từ online đến offline. rất tiện lợi.</li>\n<li><strong>Có xe trung chuyển:</strong> Tại nhiều thành phố lớn. Phương Trang có dịch vụ xe trung chuyển miễn phí đưa đón hành khách trong khu vực nội thành. đây là một điểm cộng rất lớn.</li>\n<li><strong>Nhân viên chuyên nghiệp:</strong> Đội ngũ tài xế và nhân viên phục vụ được đào tạo bài bản. thái độ thân thiện.</li>\n</ul>\n<h3 id=\"nhuoc-iem\">Nhược điểm</h3>\n<ul>\n<li><strong>Thường xuyên đông khách:</strong> Do là hãng xe lớn và uy tín. xe Phương Trang thường rất đông. đặc biệt vào dịp lễ Tết. việc mua vé có thể khó khăn và trải nghiệm trên xe đôi khi hơi ồn ào.</li>\n<li><strong>Tình trạng trễ giờ:</strong> Mặc dù hiếm khi xảy ra. nhưng vào những ngày cao điểm hoặc do điều kiện giao thông. xe có thể khởi hành hoặc đến nơi trễ hơn so với dự kiến.</li>\n<li><strong>Chất lượng không đồng đều:</strong> Tại một số tuyến đường ít phổ biến hơn. chất lượng xe hoặc thái độ phục vụ đôi khi không được tốt bằng các tuyến chính.</li>\n</ul>\n<p>Nhìn chung. với những gì đã và đang làm được. nhà xe Phương Trang vẫn là một sự lựa chọn đáng tin cậy cho các hành trình dài của bạn.</p>\n<h2 id=\"cau-hoi-thuong-gap-ve-nha-xe-phuong-trang-faq\">Câu hỏi thường gặp về nhà xe Phương Trang (FAQ)</h2>\n<p>Chúng LimousineVN đã tổng hợp một số câu hỏi mà hành khách thường thắc mắc nhất khi sử dụng dịch vụ của xe khách Phương Trang.</p>\n<p><strong>1. Làm sao để liên hệ tổng đài nhà xe Phương Trang?</strong></p>\n<p>Bạn có thể liên hệ tổng đài Phương Trang qua số điện thoại duy nhất trên toàn quốc là <strong>1900 6067</strong>. Sau khi kết nối. bạn có thể chọn các phím nhánh để được hỗ trợ về đặt vé. gửi hàng hoặc các vấn đề khác.</p>\n<p><strong>2. LimousineVN có thể hủy hoặc đổi vé xe Phương Trang đã đặt không?</strong></p>\n<p>Có. Theo chính sách của Phương Trang, bạn có thể đổi hoặc hủy vé. Tuy nhiên. bạn cần thực hiện việc này trước giờ xe khởi hành một khoảng thời gian nhất định (thường là vài giờ) và có thể phải chịu một khoản phí nhỏ. Tốt nhất là bạn nên liên hệ trực tiếp với tổng đài hoặc đến văn phòng gần nhất để được hỗ trợ chi tiết.</p>\n<p><strong>3. Xe Phương Trang có dịch vụ trung chuyển tận nơi không?</strong></p>\n<p>Có. Tại các thành phố lớn như TP.HCM, Đà Lạt, Cần Thơ, Nha Trang, Đà Nẵng&hellip;, nhà xe Phương Trang có cung cấp dịch vụ xe trung chuyển miễn phí để đưa đón hành khách trong phạm vi bán kính quy định (thường là 10km) từ các bến xe hoặc văn phòng chính. Khi đặt vé. bạn nên hỏi rõ nhân viên về điểm đón/trả của xe trung chuyển để sắp xếp cho thuận tiện.</p>\n<p><strong>4. LimousineVN có thể mang thú cưng lên xe Phương Trang không?</strong></p>\n<p>Theo quy định hiện tại, vì lý do vệ sinh và để tránh ảnh hưởng đến các hành khách khác, nhà xe Phương Trang không chấp nhận vận chuyển thú cưng (chó, mèo&hellip;) trên khoang hành khách. Tuy nhiên. bạn có thể gửi thú cưng theo dạng hàng hóa ký gửi. được đặt trong lồng chuyên dụng và để dưới hầm xe. Hãy liên hệ trước với FUTA Express để biết quy định chi tiết.</p>\n<p>Hy vọng bài viết này đã cung cấp cho bạn những thông tin hữu ích và toàn diện về <strong>nhà xe Phương Trang</strong>. Chúc bạn có những chuyến đi an toàn và thoải mái cùng FUTA Bus Lines!</p><section class=\"faq-block\"><h2>Câu hỏi thường gặp (FAQ)</h2><dl>\n<dt>Làm sao để liên hệ tổng đài nhà xe Phương Trang?</dt><dd>Bạn có thể liên hệ tổng đài Phương Trang qua số điện thoại duy nhất trên toàn quốc là 1900 6067. Sau khi kết nối, bạn có thể chọn các phím nhánh để được hỗ trợ về đặt vé, gửi hàng hoặc các vấn đề khác.</dd>\n<dt>Tôi có thể hủy hoặc đổi vé xe Phương Trang đã đặt không?</dt><dd>Có. Theo chính sách của Phương Trang, bạn có thể đổi hoặc hủy vé. Tuy nhiên, bạn cần thực hiện việc này trước giờ xe khởi hành một khoảng thời gian nhất định (thường là vài giờ) và có thể phải chịu một khoản phí nhỏ. Tốt nhất là bạn nên liên hệ trực tiếp với tổng đài hoặc đến văn phòng gần nhất để được hỗ trợ chi tiết.</dd>\n<dt>Xe Phương Trang có dịch vụ trung chuyển tận nơi không?</dt><dd>Có. Tại các thành phố lớn như TP.HCM, Đà Lạt, Cần Thơ, Nha Trang, Đà Nẵng..., nhà xe Phương Trang có cung cấp dịch vụ xe trung chuyển miễn phí để đưa đón hành khách trong phạm vi bán kính quy định (thường là 10km) từ các bến xe hoặc văn phòng chính. Khi đặt vé, bạn nên hỏi rõ nhân viên về điểm đón/trả của xe trung chuyển.</dd>\n<dt>Tôi có thể mang thú cưng lên xe Phương Trang không?</dt><dd>Theo quy định hiện tại, nhà xe Phương Trang không chấp nhận vận chuyển thú cưng trên khoang hành khách. Tuy nhiên, bạn có thể gửi thú cưng theo dạng hàng hóa ký gửi qua dịch vụ FUTA Express, với điều kiện thú cưng phải được đặt trong lồng chuyên dụng và để dưới hầm xe.</dd>\n</dl></section>\n</div>",
+      "rendered": "<div class='entry-content'>\n<h2 id=\"nha-xe-phuong-trang-tong-ai-at-ve-online-lich-trinh-anh-gia-chi-tiet\">Nhà Xe Phương Trang: Tổng Đài, Đặt Vé Online, Lịch Trình &amp; Đánh Giá Chi Tiết</h2>\n<p>Khi nhắc đến những chuyến đi đường dài tại Việt Nam, cái tên <strong>nhà xe Phương Trang</strong> (hay FUTA Bus Lines) gần như là lựa chọn hàng đầu của rất nhiều hành khách. Với màu cam đặc trưng, mạng lưới tuyến đường rộng khắp và chất lượng dịch vụ không ngừng được cải thiện, Phương Trang đã khẳng định vị thế vững chắc trong ngành vận tải hành khách. </p>\n<p>Bài viết này sẽ là cẩm nang toàn tập, cung cấp cho bạn mọi thông tin cần thiết về nhà xe Phương Trang, từ cách liên hệ tổng đài, đặt vé nhanh chóng, tra cứu lịch trình cho đến các dịch vụ tiện ích khác. Cùng khám phá ngay nhé!</p>\n<h2 id=\"gioi-thieu-tong-quan-ve-nha-xe-phuong-trang-futa-bus-lines\">Giới thiệu tổng quan về nhà xe Phương Trang &#8211; FUTA Bus Lines</h2>\n<p>LimousineVN Cổ phần Xe khách Phương Trang &#8211; FUTA Bus Lines được thành lập từ năm 2001. Trải qua hơn hai thập kỷ hình thành và phát triển, Phương Trang đã vươn lên trở thành một trong những doanh nghiệp vận tải lớn và uy tín nhất Việt Nam. </p>\n<p>Với phương châm &ldquo;Chất lượng là danh dự&rdquo;, hãng xe không ngừng đầu tư vào dàn xe đời mới, chủ yếu là các dòng xe giường nằm cao cấp, xe limousine sang trọng, đảm bảo mang đến cho hành khách trải nghiệm êm ái, an toàn và tiện nghi trên mỗi hành trình. Mạng lưới của Phương Trang phủ sóng khắp các tỉnh thành từ Nam ra Bắc, đặc biệt mạnh ở khu vực miền Nam và miền Trung, đáp ứng nhu cầu di chuyển đa dạng của người dân.</p>\n<p>Không chỉ dừng lại ở vận tải hành khách, FUTA Bus Lines còn mở rộng sang các lĩnh vực khác như chuyển phát nhanh hàng hóa (FUTA Express), taxi (FUTA Taxi), mang đến một hệ sinh thái dịch vụ toàn diện.</p>\n<h2 id=\"huong-dan-chi-tiet-4-cach-at-ve-xe-phuong-trang-nhanh-va-tien-loi\">Hướng dẫn chi tiết 4 cách đặt vé xe Phương Trang nhanh và tiện lợi</h2>\n<p>Bạn đang băn khoăn không biết làm thế nào để đặt vé xe khách Phương Trang? Rất đơn giản! Hãng xe cung cấp nhiều phương thức đặt vé linh hoạt để bạn dễ dàng lựa chọn.</p>\n<h3 id=\"1-at-ve-qua-tong-ai-phuong-trang\">1. Đặt vé qua tổng đài Phương Trang</h3>\n<p>Đây là cách truyền thống và được nhiều người lựa chọn, đặc biệt là những hành khách lớn tuổi hoặc không rành công nghệ. Bạn chỉ cần gọi điện thoại đến tổng đài đặt vé toàn quốc.</p>\n<ul>\n<li><strong>Số tổng đài:</strong> <strong>1900 6067</strong></li>\n<li><strong>Ưu điểm:</strong> Nhanh chóng. được nhân viên tư vấn trực tiếp về lịch trình. giá vé. loại xe và các chương trình khuyến mãi.</li>\n<li><strong>Lưu ý:</strong> Tổng đài có thể bị quá tải vào các dịp lễ. Tết hoặc giờ cao điểm. Bạn nên chuẩn bị sẵn thông tin về chuyến đi (điểm đi. điểm đến. ngày giờ) để quá trình đặt vé diễn ra thuận lợi.</li>\n</ul>\n<h3 id=\"2-at-ve-online-qua-website-futa-bus-lines\">2. Đặt vé online qua website FUTA Bus Lines</h3>\n<p>Với sự phát triển của công nghệ. đặt vé trực tuyến đang trở thành xu hướng. Website của Phương Trang có giao diện thân thiện, dễ sử dụng.</p>\n<ul>\n<li><strong>Bước 1:</strong> Truy cập website chính thức: <code>futabus.vn</code></li>\n<li><strong>Bước 2:</strong> Tại trang chủ, chọn điểm đi, điểm đến, ngày đi và nhấn &ldquo;Tìm chuyến&rdquo;.</li>\n<li><strong>Bước 3:</strong> Hệ thống sẽ hiển thị danh sách các chuyến xe có trong ngày. Bạn chọn giờ khởi hành và vị trí giường/ghế mong muốn.</li>\n<li><strong>Bước 4:</strong> Điền đầy đủ thông tin hành khách (họ tên. số điện thoại. email).</li>\n<li><strong>Bước 5:</strong> Chọn phương thức thanh toán (thẻ ATM. thẻ tín dụng. ví điện tử ZaloPay. Momo&hellip;). Sau khi thanh toán thành công. vé điện tử sẽ được gửi về email hoặc số điện thoại của bạn.</li>\n</ul>\n<h3 id=\"3-at-ve-qua-ung-dung-futa\">3. Một kinh nghiệm nhỏ. Đặt vé qua ứng dụng FUTA</h3>\n<p>Ứng dụng FUTA là công cụ đặt vé tiện lợi nhất. cho phép bạn chủ động quản lý chuyến đi ngay trên điện thoại thông minh.</p>\n<ul>\n<li><strong>Bước 1:</strong> Tải ứng dụng &ldquo;FUTA&rdquo; trên App Store (iOS) hoặc Google Play (Android).</li>\n<li><strong>Bước 2:</strong> Đăng ký/đăng nhập tài khoản.</li>\n<li><strong>Bước 3:</strong> Thực hiện các bước tìm chuyến. chọn chỗ và điền thông tin tương tự như trên website.</li>\n<li><strong>Bước 4:</strong> Thanh toán an toàn qua các cổng thanh toán tích hợp.</li>\n<li><strong>Ưu điểm của app:</strong> Thường xuyên có mã giảm giá độc quyền. dễ dàng quản lý vé đã đặt. theo dõi lịch sử chuyến đi và cập nhật thông tin nhanh nhất.</li>\n</ul>\n<h3 id=\"4-mua-ve-truc-tiep-tai-quay-ve-va-ai-ly\">4. Mua vé trực tiếp tại quầy vé và đại lý</h3>\n<p>Nếu bạn ở gần các bến xe hoặc văn phòng của Phương Trang. bạn có thể đến mua vé trực tiếp. </p>\n<ul>\n<li><strong>Cách làm:</strong> Đến quầy vé. cung cấp thông tin chuyến đi cho nhân viên. chọn chỗ. thanh toán và nhận vé giấy.</li>\n<li><strong>Ưu điểm:</strong> Được cầm vé giấy ngay lập tức. phù hợp cho những người không quen thanh toán online.</li>\n<li><strong>Nhược điểm:</strong> Mất thời gian di chuyển. có thể phải xếp hàng chờ đợi. và những vị trí đẹp có thể đã được đặt hết qua kênh online.</li>\n</ul>\n<h2 id=\"cap-nhat-he-thong-tuyen-uong-va-lich-trinh-xe-phuong-trang\">Cập nhật hệ thống tuyến đường và lịch trình xe Phương Trang</h2>\n<p>Nhà xe Phương Trang có mạng lưới tuyến đường rộng lớn. kết nối hàng trăm địa điểm trên cả nước. Dưới đây là một số tuyến đường phổ biến và được nhiều hành khách lựa chọn nhất.</p>\n<h3 id=\"cac-tuyen-uong-trong-iem\">Các tuyến đường trọng điểm</h3>\n<p>Phương Trang khai thác mạnh mẽ các tuyến đường xuất phát từ TP. Hồ Chí Minh đi các tỉnh miền Tây. miền Trung và Tây Nguyên.</p>\n<ul>\n<li><strong>Sài Gòn ⇔ Đà Lạt:</strong> Đây là một trong những tuyến &ldquo;hot&rdquo; nhất. đặc biệt vào cuối tuần và các kỳ nghỉ. Xe giường nằm cao cấp chạy liên tục trong ngày.</li>\n<li><strong>Sài Gòn ⇔ Nha Trang / Mũi Né:</strong> Tuyến đường biển quen thuộc được Phương Trang phục vụ với tần suất dày đặc.</li>\n<li><strong>Sài Gòn ⇔ Cần Thơ:</strong> Tuyến đường huyết mạch kết nối trung tâm kinh tế phía Nam với thủ phủ miền Tây.</li>\n<li><strong>Sài Gòn ⇔ Các tỉnh miền Tây khác:</strong> Rạch Giá, Cà Mau, Châu Đốc, Sóc Trăng&hellip;</li>\n<li><strong>Đà Nẵng ⇔ Sài Gòn / Đà Lạt:</strong> Kết nối các trung tâm du lịch lớn của cả nước.</li>\n</ul>\n<h3 id=\"bang-gia-ve-va-thoi-gian-di-chuyen-mot-so-tuyen-pho-bien\">Bảng giá vé và thời gian di chuyển một số tuyến phổ biến</h3>\n<p>Lưu ý: Giá vé và thời gian có thể thay đổi tùy thuộc vào loại xe, thời điểm đặt vé (ngày thường, cuối tuần, lễ Tết) và tình hình giao thông.</p>\n<table>\n<thead>\n<tr>\n<th style=\"text-align: left;\">Tuyến đường</th>\n<th style=\"text-align: left;\">Giá vé tham khảo (VNĐ)</th>\n<th style=\"text-align: left;\">Thời gian di chuyển (ước tính)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align: left;\">Sài Gòn ⇔ Đà Lạt</td>\n<td style=\"text-align: left;\">300.000 &#8211; 400.000</td>\n<td style=\"text-align: left;\">~ 6 &#8211; 8 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Sài Gòn ⇔ Nha Trang</td>\n<td style=\"text-align: left;\">250.000 &#8211; 350.000</td>\n<td style=\"text-align: left;\">~ 8 &#8211; 9 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Sài Gòn ⇔ Cần Thơ</td>\n<td style=\"text-align: left;\">150.000 &#8211; 200.000</td>\n<td style=\"text-align: left;\">~ 3 &#8211; 4 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Sài Gòn ⇔ Rạch Giá</td>\n<td style=\"text-align: left;\">170.000 &#8211; 220.000</td>\n<td style=\"text-align: left;\">~ 5 &#8211; 6 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Sài Gòn ⇔ Đà Nẵng</td>\n<td style=\"text-align: left;\">400.000 &#8211; 550.000</td>\n<td style=\"text-align: left;\">~ 18 &#8211; 20 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Cần Thơ ⇔ Cà Mau</td>\n<td style=\"text-align: left;\">130.000 &#8211; 180.000</td>\n<td style=\"text-align: left;\">~ 3 &#8211; 4 tiếng</td>\n</tr>\n<tr>\n<td style=\"text-align: left;\">Đà Lạt ⇔ Nha Trang</td>\n<td style=\"text-align: left;\">160.000 &#8211; 200.000</td>\n<td style=\"text-align: left;\">~ 3.5 &#8211; 4 tiếng</td>\n</tr>\n</tbody>\n</table>\n<p>Để biết thông tin chính xác nhất về lịch trình và giá vé tại thời điểm bạn đi, hãy truy cập website hoặc ứng dụng FUTA.</p>\n<h2 id=\"dich-vu-gui-hang-hoa-phuong-trang-futa-express\">Dịch vụ gửi hàng hóa Phương Trang (FUTA Express)</h2>\n<p>Bên cạnh vận chuyển hành khách, FUTA Express là dịch vụ chuyển phát nhanh hàng hóa uy tín của Phương Trang. Dịch vụ này được nhiều cá nhân và chủ shop online tin dùng nhờ những ưu điểm vượt trội:</p>\n<ul>\n<li><strong>Mạng lưới rộng khắp:</strong> Hàng hóa có thể được gửi đến hầu hết các tỉnh thành có văn phòng Phương Trang hoạt động.</li>\n<li><strong>Thời gian nhanh chóng:</strong> Hàng hóa được vận chuyển theo các chuyến xe khách nên thời gian giao nhận rất nhanh. thường chỉ trong ngày đối với các tuyến gần.</li>\n<li><strong>Giá cước hợp lý:</strong> Chi phí cạnh tranh so với các dịch vụ chuyển phát khác trên thị trường.</li>\n<li><strong>An toàn. đảm bảo:</strong> Hàng hóa được đóng gói cẩn thận và quy trình giao nhận rõ ràng.</li>\n</ul>\n<p>Để gửi hàng. bạn chỉ cần mang hàng hóa đến các trạm hoặc văn phòng của FUTA Express. điền thông tin người gửi. người nhận và thanh toán cước phí.</p>\n<ul>\n<li><strong>Tổng đài gửi hàng FUTA Express:</strong> <strong>1900 6067</strong> (nhấn phím 2)</li>\n</ul>\n<h2 id=\"anh-gia-chat-luong-dich-vu-cua-nha-xe-phuong-trang\">Đánh giá chất lượng dịch vụ của nhà xe Phương Trang</h2>\n<p>Để có cái nhìn khách quan. hãy cùng điểm qua những ưu và nhược điểm của nhà xe Phương Trang dựa trên trải nghiệm của nhiều hành khách.</p>\n<h3 id=\"uu-iem\">Ưu điểm</h3>\n<ul>\n<li><strong>Hệ thống xe hiện đại:</strong> Dàn xe giường nằm. limousine được đầu tư mới. trang bị đầy đủ tiện nghi như wifi. cổng sạc USB. máy lạnh. chăn. nước uống miễn phí.</li>\n<li><strong>Độ phủ sóng rộng:</strong> Có mặt ở hầu hết các tỉnh thành. dễ dàng di chuyển đến nhiều địa điểm.</li>\n<li><strong>Tần suất chuyến lớn:</strong> Các tuyến đường chính có xe chạy liên tục. giúp hành khách linh hoạt lựa chọn giờ khởi hành.</li>\n<li><strong>Hệ thống đặt vé đa dạng:</strong> Cung cấp nhiều kênh đặt vé từ online đến offline. rất tiện lợi.</li>\n<li><strong>Có xe trung chuyển:</strong> Tại nhiều thành phố lớn. Phương Trang có dịch vụ xe trung chuyển miễn phí đưa đón hành khách trong khu vực nội thành. đây là một điểm cộng rất lớn.</li>\n<li><strong>Nhân viên chuyên nghiệp:</strong> Đội ngũ tài xế và nhân viên phục vụ được đào tạo bài bản. thái độ thân thiện.</li>\n</ul>\n<h3 id=\"nhuoc-iem\">Nhược điểm</h3>\n<ul>\n<li><strong>Thường xuyên đông khách:</strong> Do là hãng xe lớn và uy tín. xe Phương Trang thường rất đông. đặc biệt vào dịp lễ Tết. việc mua vé có thể khó khăn và trải nghiệm trên xe đôi khi hơi ồn ào.</li>\n<li><strong>Tình trạng trễ giờ:</strong> Mặc dù hiếm khi xảy ra. nhưng vào những ngày cao điểm hoặc do điều kiện giao thông. xe có thể khởi hành hoặc đến nơi trễ hơn so với dự kiến.</li>\n<li><strong>Chất lượng không đồng đều:</strong> Tại một số tuyến đường ít phổ biến hơn. chất lượng xe hoặc thái độ phục vụ đôi khi không được tốt bằng các tuyến chính.</li>\n</ul>\n<p>Nhìn chung. với những gì đã và đang làm được. nhà xe Phương Trang vẫn là một sự lựa chọn đáng tin cậy cho các hành trình dài của bạn.</p>\n<h2 id=\"cau-hoi-thuong-gap-ve-nha-xe-phuong-trang-faq\">Câu hỏi thường gặp về nhà xe Phương Trang (FAQ)</h2>\n<p>Chúng LimousineVN đã tổng hợp một số câu hỏi mà hành khách thường thắc mắc nhất khi sử dụng dịch vụ của xe khách Phương Trang.</p>\n<p><strong>1. Làm sao để liên hệ tổng đài nhà xe Phương Trang?</strong></p>\n<p>Bạn có thể liên hệ tổng đài Phương Trang qua số điện thoại duy nhất trên toàn quốc là <strong>1900 6067</strong>. Sau khi kết nối. bạn có thể chọn các phím nhánh để được hỗ trợ về đặt vé. gửi hàng hoặc các vấn đề khác.</p>\n<p><strong>2. LimousineVN có thể hủy hoặc đổi vé xe Phương Trang đã đặt không?</strong></p>\n<p>Có. Theo chính sách của Phương Trang, bạn có thể đổi hoặc hủy vé. Tuy nhiên. bạn cần thực hiện việc này trước giờ xe khởi hành một khoảng thời gian nhất định (thường là vài giờ) và có thể phải chịu một khoản phí nhỏ. Tốt nhất là bạn nên liên hệ trực tiếp với tổng đài hoặc đến văn phòng gần nhất để được hỗ trợ chi tiết.</p>\n<p><strong>3. Xe Phương Trang có dịch vụ trung chuyển tận nơi không?</strong></p>\n<p>Có. Tại các thành phố lớn như TP.HCM, Đà Lạt, Cần Thơ, Nha Trang, Đà Nẵng&hellip;, nhà xe Phương Trang có cung cấp dịch vụ xe trung chuyển miễn phí để đưa đón hành khách trong phạm vi bán kính quy định (thường là 10km) từ các bến xe hoặc văn phòng chính. Khi đặt vé. bạn nên hỏi rõ nhân viên về điểm đón/trả của xe trung chuyển để sắp xếp cho thuận tiện.</p>\n<p><strong>4. LimousineVN có thể mang thú cưng lên xe Phương Trang không?</strong></p>\n<p>Theo quy định hiện tại, vì lý do vệ sinh và để tránh ảnh hưởng đến các hành khách khác, nhà xe Phương Trang không chấp nhận vận chuyển thú cưng (chó, mèo&hellip;) trên khoang hành khách. Tuy nhiên. bạn có thể gửi thú cưng theo dạng hàng hóa ký gửi. được đặt trong lồng chuyên dụng và để dưới hầm xe. Hãy liên hệ trước với FUTA Express để biết quy định chi tiết.</p>\n<p>Hy vọng bài viết này đã cung cấp cho bạn những thông tin hữu ích và toàn diện về <strong>nhà xe Phương Trang</strong>. Chúc bạn có những chuyến đi an toàn và thoải mái cùng FUTA Bus Lines!</p>\n<section class=\"faq-block\">\n<h2>Câu hỏi thường gặp (FAQ)</h2>\n<dl>\n<dt>Làm sao để liên hệ tổng đài nhà xe Phương Trang?</dt>\n<dd>Bạn có thể liên hệ tổng đài Phương Trang qua số điện thoại duy nhất trên toàn quốc là 1900 6067. Sau khi kết nối, bạn có thể chọn các phím nhánh để được hỗ trợ về đặt vé, gửi hàng hoặc các vấn đề khác.</dd>\n<dt>Tôi có thể hủy hoặc đổi vé xe Phương Trang đã đặt không?</dt>\n<dd>Có. Theo chính sách của Phương Trang, bạn có thể đổi hoặc hủy vé. Tuy nhiên, bạn cần thực hiện việc này trước giờ xe khởi hành một khoảng thời gian nhất định (thường là vài giờ) và có thể phải chịu một khoản phí nhỏ. Tốt nhất là bạn nên liên hệ trực tiếp với tổng đài hoặc đến văn phòng gần nhất để được hỗ trợ chi tiết.</dd>\n<dt>Xe Phương Trang có dịch vụ trung chuyển tận nơi không?</dt>\n<dd>Có. Tại các thành phố lớn như TP.HCM, Đà Lạt, Cần Thơ, Nha Trang, Đà Nẵng&#8230;, nhà xe Phương Trang có cung cấp dịch vụ xe trung chuyển miễn phí để đưa đón hành khách trong phạm vi bán kính quy định (thường là 10km) từ các bến xe hoặc văn phòng chính. Khi đặt vé, bạn nên hỏi rõ nhân viên về điểm đón/trả của xe trung chuyển.</dd>\n<dt>Tôi có thể mang thú cưng lên xe Phương Trang không?</dt>\n<dd>Theo quy định hiện tại, nhà xe Phương Trang không chấp nhận vận chuyển thú cưng trên khoang hành khách. Tuy nhiên, bạn có thể gửi thú cưng theo dạng hàng hóa ký gửi qua dịch vụ FUTA Express, với điều kiện thú cưng phải được đặt trong lồng chuyên dụng và để dưới hầm xe.</dd>\n</dl>\n</section>\n</div>\n",
+      "protected": false,
+      "block_version": 0
+    },
+    "excerpt": {
+      "raw": "",
+      "rendered": "<p>Nhà Xe Phương Trang: Tổng Đài, Đặt Vé Online, Lịch Trình &amp; Đánh Giá Chi Tiết Khi nhắc đến những chuyến đi đường dài tại Việt Nam, cái tên nhà xe Phương Trang (hay FUTA Bus Lines) gần như là lựa chọn hàng đầu của rất nhiều hành khách. Với màu cam đặc trưng, mạng [&hellip;]</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 25,
+    "comment_status": "open",
+    "ping_status": "open",
+    "sticky": false,
+    "template": "",
+    "format": "standard",
+    "meta": {
+      "footnotes": ""
+    },
+    "categories": [
+      3,
+      5,
+      1
+    ],
+    "tags": [],
+    "permalink_template": "https://limousinevn.vn/%postname%/",
+    "generated_slug": "nha-xe-phuong-trang-tong-dai-dat-ve-online-lich-trinh-moi-nhat👉-ban-co-the-xem-them-tai-limousinevn-de-cap-nhat-chi-tiet-moi-nhat",
+    "class_list": [
+      "post-26",
+      "post",
+      "type-post",
+      "status-publish",
+      "format-standard",
+      "has-post-thumbnail",
+      "hentry",
+      "category-nha-xe",
+      "category-noi-bat",
+      "category-tin-tuc"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://limousinevn.vn/wp-json/wp/v2/posts/26",
+          "targetHints": {
+            "allow": [
+              "GET",
+              "POST",
+              "PUT",
+              "PATCH",
+              "DELETE"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://limousinevn.vn/wp-json/wp/v2/posts"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://limousinevn.vn/wp-json/wp/v2/types/post"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://limousinevn.vn/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://limousinevn.vn/wp-json/wp/v2/comments?post=26"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 0,
+          "href": "https://limousinevn.vn/wp-json/wp/v2/posts/26/revisions"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://limousinevn.vn/wp-json/wp/v2/media/25"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://limousinevn.vn/wp-json/wp/v2/media?parent=26"
+        }
+      ],
+      "wp:term": [
+        {
+          "taxonomy": "category",
+          "embeddable": true,
+          "href": "https://limousinevn.vn/wp-json/wp/v2/categories?post=26"
+        },
+        {
+          "taxonomy": "post_tag",
+          "embeddable": true,
+          "href": "https://limousinevn.vn/wp-json/wp/v2/tags?post=26"
+        }
+      ],
+      "wp:action-publish": [
+        {
+          "href": "https://limousinevn.vn/wp-json/wp/v2/posts/26"
+        }
+      ],
+      "wp:action-unfiltered-html": [
+        {
+          "href": "https://limousinevn.vn/wp-json/wp/v2/posts/26"
+        }
+      ],
+      "wp:action-sticky": [
+        {
+          "href": "https://limousinevn.vn/wp-json/wp/v2/posts/26"
+        }
+      ],
+      "wp:action-assign-author": [
+        {
+          "href": "https://limousinevn.vn/wp-json/wp/v2/posts/26"
+        }
+      ],
+      "wp:action-create-categories": [
+        {
+          "href": "https://limousinevn.vn/wp-json/wp/v2/posts/26"
+        }
+      ],
+      "wp:action-assign-categories": [
+        {
+          "href": "https://limousinevn.vn/wp-json/wp/v2/posts/26"
+        }
+      ],
+      "wp:action-create-tags": [
+        {
+          "href": "https://limousinevn.vn/wp-json/wp/v2/posts/26"
+        }
+      ],
+      "wp:action-assign-tags": [
+        {
+          "href": "https://limousinevn.vn/wp-json/wp/v2/posts/26"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  "featured_media_id": 25,
+  "inline_image_urls": [],
+  "post_type": "posts",
+  "categories": [
+    3,
+    5,
+    1
+  ]
+}
